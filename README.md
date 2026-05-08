@@ -69,4 +69,4 @@ Accuracy: 94%
 
 # About
 
-This project demonstrates how machine learning can be used to identify suspicious financial transactions and help reduce fraud risk through automated prediction.
+This project demonstrates how machine learning can be used to identify suspicious financial transactions and help reduce fraud risk through automated prediction. 
